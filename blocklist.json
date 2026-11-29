@@ -17,7 +17,12 @@
   ],
   "ips": [
     {"v":"91.235.165.117","note":"restream de pe IP fix (Nickelodeon, TLC, Warner, Viasat Kino, Music Channel…)","added":"2026-11-29"},
-    {"v":"89.38.8.130","note":"restream de pe IP fix (Exploris)","added":"2026-11-29"}
+    {"v":"89.38.8.130","note":"restream de pe IP fix (Exploris)","added":"2026-11-29"},
+    {"v":"88.212.15.50","note":"restream ilegal de pe IP-ul unui operator de cablu din Slovacia (Antik): HBO, Cinemax, Discovery, History, National Geographic, Viasat, HGTV, Paprika, Warner","added":"2026-11-29"},
+    {"v":"88.212.7.14","note":"restream ilegal de pe IP-ul unui operator de cablu din Slovacia (Antik/Carbonet): Cartoon Network, Cartoonito, JimJam, History, National Geographic, HGTV, Paprika","added":"2026-11-29"},
+    {"v":"92.114.85.87","note":"restream ilegal de pe un server închiriat din Olanda (DediFix): Cartoon Network, Cartoonito, Nat Geo Wild, JimJam, Viasat Explore, Viasat History","added":"2026-11-29"},
+    {"v":"38.134.250.110","note":"restream ilegal de pe un server din SUA (Cogent): Warner TV","added":"2026-11-29"},
+    {"v":"85.237.89.159","note":"restream ilegal de pe un server din Marea Britanie: Discovery Channel","added":"2026-11-29"}
   ],
   "urls": [
     {"v":"https://rundle.tv/proxy5.php","note":"proxy de restream","added":"2026-11-29"},

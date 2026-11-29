@@ -574,7 +574,7 @@
       "name": "Pro Arena",
       "cat": "Sport",
       "urls": [
-        "****"
+        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0"
       ],
       "logo": "logos/proarena.png",
       "logoBg": "light",
@@ -740,7 +740,7 @@
       "name": "Pro Cinema",
       "cat": "Filme",
       "urls": [
-        "****"
+        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0"
       ],
       "logo": "logos/procinema.png",
       "logoBg": "light",
@@ -1372,7 +1372,7 @@
       "name": "Speranța TV",
       "cat": "Religioase",
       "urls": [
-        "https://jstre.am/live/jsl:2gNjpghXRLE.m3u8"
+        "https://cdn-ro-otp.b-cdn.net/hcorg_71rJgMo5bcg/s/jsl_2gNjpghXRLE/master.m3u8"
       ],
       "logo": "logos/sperantatv.png",
       "tvgId": "SperantaTV.ro@SD"

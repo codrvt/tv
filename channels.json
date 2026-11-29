@@ -461,41 +461,45 @@
    "id": "digisport1",
    "name": "Digi Sport 1",
    "cat": "Sport",
-   "urls": [],
+   "urls": [
+    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk1%2Fusergendx419snx12kdgwqrnd.m3u8"
+   ],
    "logo": "logos/digisport1.png",
    "logoBg": "light",
-   "tvgId": "DigiSport1.ro@SD",
-   "blocked": true
+   "tvgId": "DigiSport1.ro@SD"
   },
   {
    "id": "digisport2",
    "name": "Digi Sport 2",
    "cat": "Sport",
-   "urls": [],
+   "urls": [
+    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm"
+   ],
    "logo": "logos/digisport2.png",
    "logoBg": "light",
-   "tvgId": "DigiSport2.ro@SD",
-   "blocked": true
+   "tvgId": "DigiSport2.ro@SD"
   },
   {
    "id": "digisport3",
    "name": "Digi Sport 3",
    "cat": "Sport",
-   "urls": [],
+   "urls": [
+    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm"
+   ],
    "logo": "logos/digisport3.png",
    "logoBg": "light",
-   "tvgId": "DigiSport3.ro@SD",
-   "blocked": true
+   "tvgId": "DigiSport3.ro@SD"
   },
   {
    "id": "digisport4",
    "name": "Digi Sport 4",
    "cat": "Sport",
-   "urls": [],
+   "urls": [
+    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm"
+   ],
    "logo": "logos/digisport4.png",
    "logoBg": "light",
-   "tvgId": "DigiSport4.ro@SD",
-   "blocked": true
+   "tvgId": "DigiSport4.ro@SD"
   },
   {
    "id": "pr1",
@@ -541,19 +545,21 @@
    "id": "pr5",
    "name": "Prima Sport 5",
    "cat": "Sport",
-   "urls": [],
+   "urls": [
+    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm"
+   ],
    "logo": "logos/primasport5.jpg",
-   "tvgId": "PrimaSport5.ro@HD",
-   "blocked": true
+   "tvgId": "PrimaSport5.ro@HD"
   },
   {
    "id": "antenasport",
    "name": "AntenaSport",
    "cat": "Sport",
-   "urls": [],
+   "urls": [
+    "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8"
+   ],
    "logo": "logos/antenasport.png",
-   "tvgId": "AntenaSport.ro@SD",
-   "blocked": true
+   "tvgId": "AntenaSport.ro@SD"
   },
   {
    "id": "sportextra",
@@ -653,10 +659,11 @@
    "id": "filmnow",
    "name": "Film Now",
    "cat": "Filme",
-   "urls": [],
+   "urls": [
+    "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8"
+   ],
    "logo": "logos/filmnow.png",
-   "tvgId": "FilmNow.ro@SD",
-   "blocked": true
+   "tvgId": "FilmNow.ro@SD"
   },
   {
    "id": "cinemaraton",
@@ -694,21 +701,23 @@
    "id": "skyshow1",
    "name": "SkyShowtime 1",
    "cat": "Filme",
-   "urls": [],
+   "urls": [
+    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm"
+   ],
    "logo": "logos/skyshowtime1.png",
    "logoBg": "light",
-   "tvgId": "SkyShowtime1.ro@HD",
-   "blocked": true
+   "tvgId": "SkyShowtime1.ro@HD"
   },
   {
    "id": "skyshow2",
    "name": "SkyShowtime 2",
    "cat": "Filme",
-   "urls": [],
+   "urls": [
+    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm"
+   ],
    "logo": "logos/skyshowtime2.png",
    "logoBg": "light",
-   "tvgId": "SkyShowtime2.ro@HD",
-   "blocked": true
+   "tvgId": "SkyShowtime2.ro@HD"
   },
   {
    "id": "cinewow",
@@ -745,18 +754,20 @@
    "id": "digiworld",
    "name": "Digi World",
    "cat": "Documentare",
-   "urls": [],
-   "logo": "logos/digiworld.png",
-   "blocked": true
+   "urls": [
+    "https://edge-ar.rcs-rds.ro/digiworldar/hd.m3u8"
+   ],
+   "logo": "logos/digiworld.png"
   },
   {
    "id": "digilife",
    "name": "Digi Life",
    "cat": "Documentare",
-   "urls": [],
+   "urls": [
+    "https://edge-ar.rcs-rds.ro/digilifear/hd.m3u8"
+   ],
    "logo": "logos/digilife.png",
-   "logoBg": "light",
-   "blocked": true
+   "logoBg": "light"
   },
   {
    "id": "discovery",
@@ -974,37 +985,41 @@
    "id": "kiss",
    "name": "Kiss TV",
    "cat": "Cultură și muzică",
-   "urls": [],
+   "urls": [
+    "https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8"
+   ],
    "logo": "logos/kisstv.png",
-   "tvgId": "KissTV.ro@SD",
-   "blocked": true
+   "tvgId": "KissTV.ro@SD"
   },
   {
    "id": "magic",
    "name": "Magic TV",
    "cat": "Cultură și muzică",
-   "urls": [],
+   "urls": [
+    "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8"
+   ],
    "logo": "logos/magictv.png",
-   "tvgId": "MagicTV.ro@SD",
-   "blocked": true
+   "tvgId": "MagicTV.ro@SD"
   },
   {
    "id": "rock",
    "name": "Rock TV",
    "cat": "Cultură și muzică",
-   "urls": [],
+   "urls": [
+    "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8"
+   ],
    "logo": "logos/rocktv.png",
-   "tvgId": "RockTV.ro@SD",
-   "blocked": true
+   "tvgId": "RockTV.ro@SD"
   },
   {
    "id": "utv",
    "name": "UTV",
    "cat": "Cultură și muzică",
-   "urls": [],
+   "urls": [
+    "https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8"
+   ],
    "logo": "logos/utv.png",
-   "tvgId": "UTV.ro@SD",
-   "blocked": true
+   "tvgId": "UTV.ro@SD"
   },
   {
    "id": "taraf",
@@ -1092,11 +1107,12 @@
    "id": "balcan",
    "name": "Balcan Music TV",
    "cat": "Cultură și muzică",
-   "urls": [],
+   "urls": [
+    "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8"
+   ],
    "logo": "logos/balcanmusictv.png",
    "logoBg": "light",
-   "tvgId": "BalcanMusicTV.ro@HD",
-   "blocked": true
+   "tvgId": "BalcanMusicTV.ro@HD"
   },
   {
    "id": "zutv",

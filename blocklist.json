@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updated": "2026-11-29",
+  "hosts": [
+    {"v":"rundle.tv","note":"proxy de restream (proxy5.php) pentru posturi cu abonament","added":"2026-11-29"},
+    {"v":"dokagents.site","note":"restream neautorizat (Digi Sport, Prima Sport, HBO, Pro Arena…)","added":"2026-11-29"},
+    {"v":"syndula001.cfd","note":"server din spatele rundle.tv (HBO, Film Now, SkyShowtime, HGTV)","added":"2026-11-29"},
+    {"v":"mofta001.cfd","note":"server din spatele rundle.tv (HBO 2, National Geographic)","added":"2026-11-29"},
+    {"v":"thobias001.cfd","note":"server din spatele rundle.tv (HBO 3, Disney Channel, TV Paprika)","added":"2026-11-29"},
+    {"v":"mangora1.cfd","note":"server din spatele rundle.tv (Cinemax, Cinemax 2, UTV)","added":"2026-11-29"},
+    {"v":"tharen001.cfd","note":"server din spatele rundle.tv (Discovery, Cartoon Network, JimJam)","added":"2026-11-29"},
+    {"v":"bogulus1.cfd","note":"server din spatele rundle.tv (Nat Geo Wild, Cartoonito)","added":"2026-11-29"},
+    {"v":"panaka001.cfd","note":"server din spatele rundle.tv (Viasat Explore/History/Nature, Balcan Music)","added":"2026-11-29"},
+    {"v":"aquax001.shop","note":"server din spatele rundle.tv (Minimax, Disney Junior)","added":"2026-11-29"},
+    {"v":"sanseny001.shop","note":"server din spatele rundle.tv (Prima Sport 4)","added":"2026-11-29"},
+    {"v":"xn--x2rw19a.space","note":"server din spatele rundle.tv (Prima Sport 2/3)","added":"2026-11-29"}
+  ],
+  "ips": [
+    {"v":"91.235.165.117","note":"restream de pe IP fix (Nickelodeon, TLC, Warner, Viasat Kino, Music Channel…)","added":"2026-11-29"},
+    {"v":"89.38.8.130","note":"restream de pe IP fix (Exploris)","added":"2026-11-29"}
+  ],
+  "urls": [
+    {"v":"https://rundle.tv/proxy5.php","note":"proxy de restream","added":"2026-11-29"},
+    {"v":"http://rundle.tv/proxy5.php","note":"proxy de restream","added":"2026-11-29"}
+  ]
+}

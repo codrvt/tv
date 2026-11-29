@@ -1,1499 +1,1513 @@
 {
- "version": 2,
- "updated": "2026-11-29",
- "channels": [
-  {
-   "id": "tvr1",
-   "name": "TVR 1",
-   "cat": "Generaliste",
-   "urls": [
-    "https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/chunklist_b5050000.m3u8",
-    "https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-1.png",
-   "tvgId": "TVR1.ro@SD"
-  },
-  {
-   "id": "tvr2",
-   "name": "TVR 2",
-   "cat": "Generaliste",
-   "urls": [
-    "https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/chunklist_b2250000.m3u8",
-    "https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-2.png",
-   "tvgId": "TVR2.ro@SD"
-  },
-  {
-   "id": "tvr3",
-   "name": "TVR 3",
-   "cat": "Regionale",
-   "urls": [
-    "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/chunklist_b2300000.m3u8",
-    "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-3.png",
-   "tvgId": "TVR3.ro@SD"
-  },
-  {
-   "id": "tvrinfo",
-   "name": "TVR Info",
-   "cat": "Știri",
-   "urls": [
-    "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/chunklist_b4900000.m3u8",
-    "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-info.png",
-   "tvgId": "TVRInfo.ro@SD"
-  },
-  {
-   "id": "tvrcultural",
-   "name": "TVR Cultural",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/chunklist_b3000000.m3u8",
-    "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-cultural.png",
-   "tvgId": "TVRCultural.ro@SD"
-  },
-  {
-   "id": "tvrfolclor",
-   "name": "TVR Folclor",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/chunklist_b3000000.m3u8",
-    "https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-folclor.png",
-   "tvgId": "TVRFolclor.ro@SD"
-  },
-  {
-   "id": "tvrsport",
-   "name": "TVR Sport",
-   "cat": "Sport",
-   "urls": [
-    "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/chunklist_b3400000.m3u8",
-    "https://hls01ns.antenaplay.ro/hls/tvr-sport-hd/index.m3u8",
-    "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-sport.png",
-   "tvgId": "TVRSport.ro@SD"
-  },
-  {
-   "id": "tvrinternational",
-   "name": "TVR International",
-   "cat": "Generaliste",
-   "urls": [
-    "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/chunklist_b3750000.m3u8",
-    "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-international.png",
-   "tvgId": "TVRInternational.ro@SD"
-  },
-  {
-   "id": "digi24",
-   "name": "Digi 24",
-   "cat": "Știri",
-   "urls": [
-    "https://edge-ar.rcs-rds.ro/digi24ar/hd.m3u8",
-    "https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8"
-   ],
-   "logo": "logos/digi-24.png",
-   "tvgId": "Digi24.ro@SD"
-  },
-  {
-   "id": "kanald",
-   "name": "Kanal D",
-   "cat": "Generaliste",
-   "urls": [
-    "https://stream1.kanald.ro/iphone/knd-live_mid/index.m3u8",
-    "https://stream1.kanald.ro/iphone/knd-live.m3u8"
-   ],
-   "logo": "logos/kanal-d.png",
-   "tvgId": "KanalD.ro@SD"
-  },
-  {
-   "id": "kanald2",
-   "name": "Kanal D2",
-   "cat": "Divertisment",
-   "urls": [
-    "https://stream2.kanald.ro/iphone/knd2-live_mid/index.m3u8",
-    "https://stream2.kanald.ro/iphone/knd2-live.m3u8"
-   ],
-   "logo": "logos/kanal-d2.png",
-   "tvgId": "KanalD2.ro@SD"
-  },
-  {
-   "id": "realitatea",
-   "name": "Realitatea Plus",
-   "cat": "Știri",
-   "urls": [
-    "https://stream.realitatea.net/realitatea/plus_md/ts:playlist.m3u8"
-   ],
-   "logo": "logos/realitatea-plus.png",
-   "tvgId": "RealitateaPlus.ro@SD"
-  },
-  {
-   "id": "realitatasport",
-   "name": "Realitatea Sportivă",
-   "cat": "Sport",
-   "urls": [
-    "https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8",
-    "http://91.235.165.117:8001/play/a083/index.m3u8"
-   ],
-   "logo": "logos/realitatea-sportiva.png",
-   "tvgId": "RealitateaSportiva.ro@SD"
-  },
-  {
-   "id": "realitatastar",
-   "name": "Realitatea Star",
-   "cat": "Divertisment",
-   "urls": [
-    "https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8",
-    "http://91.235.165.117:8001/play/a08e/index.m3u8"
-   ],
-   "logo": "logos/realitatea-star.png",
-   "tvgId": "RealitateaStar.ro@SD"
-  },
-  {
-   "id": "aleph",
-   "name": "Aleph News",
-   "cat": "Știri",
-   "urls": [
-    "https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8"
-   ],
-   "logo": "logos/aleph-news.png",
-   "tvgId": "AlephNews.ro@SD"
-  },
-  {
-   "id": "profi24",
-   "name": "Profi 24",
-   "cat": "Știri",
-   "urls": [
-    "https://live.ro24tv.ro/hls/stream.m3u8"
-   ],
-   "logo": "logos/profi24.png",
-   "tvgId": "PROFI24TV.ro@SD"
-  },
-  {
-   "id": "credo",
-   "name": "Credo TV",
-   "cat": "Religioase",
-   "urls": [
-    "https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8"
-   ],
-   "logo": "logos/credo-tv.png",
-   "tvgId": "CredoTV.ro@SD"
-  },
-  {
-   "id": "a7tv",
-   "name": "A7 TV",
-   "cat": "Generaliste",
-   "urls": [
-    "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8"
-   ],
-   "logo": "logos/a7tv.png",
-   "tvgId": "A7TV.ro@SD"
-  },
-  {
-   "id": "dotto",
-   "name": "Dotto TV",
-   "cat": "Știri",
-   "urls": [
-    "https://live.dottotv.ro/index.m3u8"
-   ],
-   "logo": "logos/dotto-tv.png",
-   "tvgId": "DottoTV.ro@SD"
-  },
-  {
-   "id": "tvrcj",
-   "name": "TVR Cluj",
-   "cat": "Regionale",
-   "urls": [
-    "https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/chunklist_b2300000.m3u8",
-    "https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-cluj.png",
-   "tvgId": "TVRCluj.ro@SD"
-  },
-  {
-   "id": "tvrcv",
-   "name": "TVR Craiova",
-   "cat": "Regionale",
-   "urls": [
-    "https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/chunklist_b2300000.m3u8",
-    "https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-craiova.png",
-   "tvgId": "TVRCraiova.ro@SD"
-  },
-  {
-   "id": "tvris",
-   "name": "TVR Iași",
-   "cat": "Regionale",
-   "urls": [
-    "https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/chunklist_b2300000.m3u8",
-    "https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-iasi.png",
-   "tvgId": "TVRIasi.ro@SD"
-  },
-  {
-   "id": "tvrtgm",
-   "name": "TVR Târgu Mureș",
-   "cat": "Regionale",
-   "urls": [
-    "https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/chunklist_b2200000.m3u8",
-    "https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-targu-mures.png",
-   "tvgId": "TVRTarguMures.ro@SD"
-  },
-  {
-   "id": "tvrtm",
-   "name": "TVR Timișoara",
-   "cat": "Regionale",
-   "urls": [
-    "https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/chunklist_b2300000.m3u8",
-    "https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8"
-   ],
-   "logo": "logos/tvr-timisoara.png",
-   "tvgId": "TVRTimisoara.ro@SD"
-  },
-  {
-   "id": "antena1",
-   "name": "Antena 1 HD",
-   "cat": "Generaliste",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8",
-    "https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01.m3u8"
-   ],
-   "logo": "logos/antena1.png",
-   "tvgId": "Antena1.ro@HD"
-  },
-  {
-   "id": "protv",
-   "name": "PRO TV HD",
-   "cat": "Generaliste",
-   "urls": [
-    "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0"
-   ],
-   "logo": "logos/protv.png",
-   "logoBg": "light",
-   "tvgId": "PROTV.ro@HD"
-  },
-  {
-   "id": "primatv",
-   "name": "Prima TV",
-   "cat": "Generaliste",
-   "urls": [
-    "http://91.235.165.117:8001/play/a023/index.m3u8"
-   ],
-   "logo": "logos/primatv.png",
-   "tvgId": "PrimaTV.ro@SD"
-  },
-  {
-   "id": "nationaltv",
-   "name": "National TV",
-   "cat": "Generaliste",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8"
-   ],
-   "logo": "logos/nationaltv.png",
-   "tvgId": "NationalTV.ro@SD"
-  },
-  {
-   "id": "national24",
-   "name": "National 24 Plus",
-   "cat": "Generaliste",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/n24-plus-sd/index.m3u8",
-    "http://91.235.165.117:8001/play/a090/index.m3u8"
-   ],
-   "logo": "logos/national24plus.png",
-   "tvgId": "National24Plus.ro@SD"
-  },
-  {
-   "id": "acasa",
-   "name": "Acasă HD",
-   "cat": "Generaliste",
-   "urls": [
-    "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0"
-   ],
-   "logo": "logos/acasa.png",
-   "tvgId": "Acasa.ro@SD"
-  },
-  {
-   "id": "acasagold",
-   "name": "Acasă Gold HD",
-   "cat": "Generaliste",
-   "urls": [
-    "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0"
-   ],
-   "logo": "logos/acasagold.png",
-   "tvgId": "AcasaGold.ro@SD"
-  },
-  {
-   "id": "metropola",
-   "name": "Metropola TV",
-   "cat": "Generaliste",
-   "urls": [
-    "https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8"
-   ],
-   "logo": "logos/metropolatv.png",
-   "tvgId": "MetropolaTV.ro@SD"
-  },
-  {
-   "id": "protvint",
-   "name": "PRO TV International",
-   "cat": "International",
-   "urls": [
-    "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0"
-   ],
-   "logo": "logos/protvinternational.png",
-   "tvgId": "PROTVInternational.ro@SD"
-  },
-  {
-   "id": "antenaint",
-   "name": "Antena International",
-   "cat": "International",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06_3000k.m3u8",
-    "https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06.m3u8"
-   ],
-   "logo": "logos/antenainternational.png",
-   "tvgId": "AntenaInternational.ro@SD"
-  },
-  {
-   "id": "france24",
-   "name": "France 24 RO",
-   "cat": "International",
-   "urls": [
-    "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8"
-   ],
-   "logo": "logos/france24.png"
-  },
-  {
-   "id": "antena3",
-   "name": "Antena 3 CNN HD",
-   "cat": "Știri",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8",
-    "https://live3vox.antenaplay.ro/a3free/a3free.m3u8"
-   ],
-   "logo": "logos/antena3cnn.png",
-   "tvgId": "Antena3CNN.ro@SD"
-  },
-  {
-   "id": "romaniatv",
-   "name": "România TV",
-   "cat": "Știri",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8"
-   ],
-   "logo": "logos/tv.png",
-   "tvgId": "RomaniaTV.ro@SD"
-  },
-  {
-   "id": "b1",
-   "name": "B1 TV",
-   "cat": "Știri",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8"
-   ],
-   "logo": "logos/b1tv.png",
-   "tvgId": "B1.ro@SD"
-  },
-  {
-   "id": "alephbiz",
-   "name": "Aleph Business",
-   "cat": "Știri",
-   "urls": [
-    "https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8"
-   ],
-   "logo": "logos/alephbusiness.png",
-   "tvgId": "AlephBusiness.ro@SD"
-  },
-  {
-   "id": "primanews",
-   "name": "Prima News",
-   "cat": "Știri",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8"
-   ],
-   "logo": "logos/primanews.png",
-   "logoBg": "light",
-   "tvgId": "PrimaNews.ro@SD"
-  },
-  {
-   "id": "euronews",
-   "name": "Euronews România",
-   "cat": "Știri",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8"
-   ],
-   "logo": "logos/euronews.png",
-   "tvgId": "EuronewsRomania.ro@SD"
-  },
-  {
-   "id": "ncn",
-   "name": "NCN",
-   "cat": "Știri",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/ncn-sd/index.m3u8"
-   ],
-   "logo": "logos/ncn.png",
-   "tvgId": "NCN.ro@SD"
-  },
-  {
-   "id": "observator",
-   "name": "Observator News",
-   "cat": "Știri",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews_3000k.m3u8",
-    "https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8"
-   ],
-   "logo": "logos/observatornews.png",
-   "tvgId": "ObservatorNews.ro@SD"
-  },
-  {
-   "id": "digisport1",
-   "name": "Digi Sport 1",
-   "cat": "Sport",
-   "urls": [
-    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk1%2Fusergendx419snx12kdgwqrnd.m3u8"
-   ],
-   "logo": "logos/digisport1.png",
-   "logoBg": "light",
-   "tvgId": "DigiSport1.ro@SD"
-  },
-  {
-   "id": "digisport2",
-   "name": "Digi Sport 2",
-   "cat": "Sport",
-   "urls": [
-    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm"
-   ],
-   "logo": "logos/digisport2.png",
-   "logoBg": "light",
-   "tvgId": "DigiSport2.ro@SD"
-  },
-  {
-   "id": "digisport3",
-   "name": "Digi Sport 3",
-   "cat": "Sport",
-   "urls": [
-    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm"
-   ],
-   "logo": "logos/digisport3.png",
-   "logoBg": "light",
-   "tvgId": "DigiSport3.ro@SD"
-  },
-  {
-   "id": "digisport4",
-   "name": "Digi Sport 4",
-   "cat": "Sport",
-   "urls": [
-    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm"
-   ],
-   "logo": "logos/digisport4.png",
-   "logoBg": "light",
-   "tvgId": "DigiSport4.ro@SD"
-  },
-  {
-   "id": "pr1",
-   "name": "Prima Sport 1",
-   "cat": "Sport",
-   "urls": [
-    "http://91.235.165.117:8001/play/a07x/index.m3u8"
-   ],
-   "logo": "logos/primasport1.png",
-   "tvgId": "PrimaSport1.ro@SD"
-  },
-  {
-   "id": "pr2",
-   "name": "Prima Sport 2",
-   "cat": "Sport",
-   "urls": [
-    "http://91.235.165.117:8001/play/a07y/index.m3u8"
-   ],
-   "logo": "logos/primasport2.png",
-   "tvgId": "PrimaSport2.ro@SD"
-  },
-  {
-   "id": "pr3",
-   "name": "Prima Sport 3",
-   "cat": "Sport",
-   "urls": [
-    "http://91.235.165.117:8001/play/a07z/index.m3u8"
-   ],
-   "logo": "logos/primasport3.png",
-   "tvgId": "PrimaSport3.ro@SD"
-  },
-  {
-   "id": "pr4",
-   "name": "Prima Sport 4",
-   "cat": "Sport",
-   "urls": [
-    "http://91.235.165.117:8001/play/a080/index.m3u8"
-   ],
-   "logo": "logos/primasport4.png",
-   "tvgId": "PrimaSport4.ro@SD"
-  },
-  {
-   "id": "pr5",
-   "name": "Prima Sport 5",
-   "cat": "Sport",
-   "urls": [
-    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm"
-   ],
-   "logo": "logos/primasport5.jpg",
-   "tvgId": "PrimaSport5.ro@HD"
-  },
-  {
-   "id": "antenasport",
-   "name": "AntenaSport",
-   "cat": "Sport",
-   "urls": [
-    "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8"
-   ],
-   "logo": "logos/antenasport.png",
-   "tvgId": "AntenaSport.ro@SD"
-  },
-  {
-   "id": "sportextra",
-   "name": "Sport Extra",
-   "cat": "Sport",
-   "urls": [
-    "http://91.235.165.117:8001/play/a087/index.m3u8"
-   ],
-   "logo": "logos/sportextra.png",
-   "logoBg": "light",
-   "tvgId": "SportExtra.ro@SD"
-  },
-  {
-   "id": "sportfm",
-   "name": "Sport Total FM",
-   "cat": "Sport",
-   "urls": [
-    "https://livesptfm.com/SPTFM/Live/playlist.m3u8"
-   ],
-   "logo": "logos/sporttotalfm.png",
-   "tvgId": "SportTotalFM.ro@SD"
-  },
-  {
-   "id": "proarena",
-   "name": "Pro Arena",
-   "cat": "Sport",
-   "urls": [
-    "http://91.235.165.117:8001/play/a082/index.m3u8"
-   ],
-   "logo": "logos/proarena.png",
-   "logoBg": "light",
-   "tvgId": "ProArena.ro@SD"
-  },
-  {
-   "id": "hbo",
-   "name": "HBO",
-   "cat": "Filme",
-   "urls": [
-    "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8"
-   ],
-   "logo": "logos/hbo.png",
-   "tvgId": "HBO.ro@SD"
-  },
-  {
-   "id": "hbo2",
-   "name": "HBO 2",
-   "cat": "Filme",
-   "urls": [
-    "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8"
-   ],
-   "logo": "logos/hbo2.png",
-   "tvgId": "HBO2.ro@SD"
-  },
-  {
-   "id": "hbo3",
-   "name": "HBO 3",
-   "cat": "Filme",
-   "urls": [
-    "http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8"
-   ],
-   "logo": "logos/hbo3.png",
-   "tvgId": "HBO3.ro@SD"
-  },
-  {
-   "id": "cinemax",
-   "name": "Cinemax",
-   "cat": "Filme",
-   "urls": [
-    "http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8"
-   ],
-   "logo": "logos/cinemax.png",
-   "logoBg": "light",
-   "tvgId": "Cinemax.cz@Romania"
-  },
-  {
-   "id": "cinemax2",
-   "name": "Cinemax 2",
-   "cat": "Filme",
-   "urls": [
-    "http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8"
-   ],
-   "logo": "logos/cinemax2.png",
-   "logoBg": "light",
-   "tvgId": "Cinemax2.cz@Romania"
-  },
-  {
-   "id": "amc",
-   "name": "AMC",
-   "cat": "Filme",
-   "urls": [
-    "http://91.235.165.117:8002/play/a008/index.m3u8"
-   ],
-   "logo": "logos/amc.png",
-   "tvgId": "AMCEurope.uk@Romania"
-  },
-  {
-   "id": "filmnow",
-   "name": "Film Now",
-   "cat": "Filme",
-   "urls": [
-    "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8"
-   ],
-   "logo": "logos/filmnow.png",
-   "tvgId": "FilmNow.ro@SD"
-  },
-  {
-   "id": "cinemaraton",
-   "name": "Cinemaraton Plus HD",
-   "cat": "Filme",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8"
-   ],
-   "logo": "logos/cinemaratonplus.png",
-   "logoBg": "light",
-   "tvgId": "CinemaratonPlus.ro@HD"
-  },
-  {
-   "id": "viasatkino",
-   "name": "Viasat Kino",
-   "cat": "Filme",
-   "urls": [
-    "http://91.235.165.117:8001/play/a055/index.m3u8"
-   ],
-   "logo": "logos/viasatkino.png",
-   "tvgId": "ViasatKino.ro@SD"
-  },
-  {
-   "id": "warner",
-   "name": "Warner TV",
-   "cat": "Filme",
-   "urls": [
-    "http://88.212.15.50/live/warner_tv/index.m3u8",
-    "http://38.134.250.110:8000/play/a029/index.m3u8"
-   ],
-   "logo": "logos/warnertv.png",
-   "tvgId": "WarnerTV.ro@SD"
-  },
-  {
-   "id": "skyshow1",
-   "name": "SkyShowtime 1",
-   "cat": "Filme",
-   "urls": [
-    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm"
-   ],
-   "logo": "logos/skyshowtime1.png",
-   "logoBg": "light",
-   "tvgId": "SkyShowtime1.ro@HD"
-  },
-  {
-   "id": "skyshow2",
-   "name": "SkyShowtime 2",
-   "cat": "Filme",
-   "urls": [
-    "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm"
-   ],
-   "logo": "logos/skyshowtime2.png",
-   "logoBg": "light",
-   "tvgId": "SkyShowtime2.ro@HD"
-  },
-  {
-   "id": "cinewow",
-   "name": "CineWow",
-   "cat": "Filme",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8"
-   ],
-   "logo": "logos/cinewow.png",
-   "tvgId": "CineWow.ro@SD"
-  },
-  {
-   "id": "bollywood",
-   "name": "Bollywood",
-   "cat": "Filme",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/bollywood-clasic-sd/index.m3u8"
-   ],
-   "logo": "logos/bollywood.png",
-   "tvgId": "BollywoodClassic.ro@Romania"
-  },
-  {
-   "id": "procinema",
-   "name": "Pro Cinema",
-   "cat": "Filme",
-   "urls": [
-    "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd"
-   ],
-   "logo": "logos/procinema.png",
-   "logoBg": "light",
-   "tvgId": "ProCinema.ro@SD"
-  },
-  {
-   "id": "digiworld",
-   "name": "Digi World",
-   "cat": "Documentare",
-   "urls": [
-    "https://edge-ar.rcs-rds.ro/digiworldar/hd.m3u8"
-   ],
-   "logo": "logos/digiworld.png"
-  },
-  {
-   "id": "digilife",
-   "name": "Digi Life",
-   "cat": "Documentare",
-   "urls": [
-    "https://edge-ar.rcs-rds.ro/digilifear/hd.m3u8"
-   ],
-   "logo": "logos/digilife.png",
-   "logoBg": "light"
-  },
-  {
-   "id": "discovery",
-   "name": "Discovery Channel",
-   "cat": "Documentare",
-   "urls": [
-    "http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8",
-    "http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8"
-   ],
-   "logo": "logos/discoverychannel.png",
-   "logoBg": "light",
-   "tvgId": "DiscoveryChannel.ro@SD"
-  },
-  {
-   "id": "history",
-   "name": "History",
-   "cat": "Documentare",
-   "urls": [
-    "http://88.212.15.50/live/test_history/playlist.m3u8",
-    "http://88.212.7.14/live/history_hun/index.m3u8"
-   ],
-   "logo": "logos/history.png",
-   "tvgId": "History.ro@SD"
-  },
-  {
-   "id": "natgeo",
-   "name": "National Geographic",
-   "cat": "Documentare",
-   "urls": [
-    "http://88.212.15.50/live/test_ngc/playlist.m3u8",
-    "http://88.212.7.14/live/ngc_hun/index.m3u8"
-   ],
-   "logo": "logos/nationalgeographic.png",
-   "logoBg": "light",
-   "tvgId": "NationalGeographic.ro@SD"
-  },
-  {
-   "id": "natgeowild",
-   "name": "Nat Geo Wild",
-   "cat": "Documentare",
-   "urls": [
-    "http://88.212.15.50/live/test_ngw/playlist.m3u8",
-    "http://92.114.85.87:8010/play/a005/index.m3u8"
-   ],
-   "logo": "logos/natgeowild.png",
-   "logoBg": "light"
-  },
-  {
-   "id": "viasatexplore",
-   "name": "Viasat Explore",
-   "cat": "Documentare",
-   "urls": [
-    "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8",
-    "http://92.114.85.87:8014/play/a00g/index.m3u8"
-   ],
-   "logo": "logos/viasatexplore.png",
-   "tvgId": "ViasatExplore.ro@SD"
-  },
-  {
-   "id": "viasathistory",
-   "name": "Viasat History",
-   "cat": "Documentare",
-   "urls": [
-    "http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8",
-    "http://92.114.85.87:8015/play/a005/index.m3u8"
-   ],
-   "logo": "logos/viasathistory.png",
-   "tvgId": "ViasatHistory.ro@SD"
-  },
-  {
-   "id": "viasatnature",
-   "name": "Viasat Nature",
-   "cat": "Documentare",
-   "urls": [
-    "http://91.235.165.117:8001/play/a093/index.m3u8"
-   ],
-   "logo": "logos/viasatnature.png",
-   "tvgId": "ViasatNature.ro@SD"
-  },
-  {
-   "id": "exploris",
-   "name": "Exploris",
-   "cat": "Documentare",
-   "urls": [
-    "http://91.235.165.117:8002/play/a091/index.m3u8",
-    "http://89.38.8.130:39419"
-   ],
-   "logo": "logos/exploris.png",
-   "tvgId": "Exploris.ro@SD"
-  },
-  {
-   "id": "minimax",
-   "name": "Minimax",
-   "cat": "Copii",
-   "urls": [
-    "http://91.235.165.117:8002/play/a014/index.m3u8"
-   ],
-   "logo": "logos/minimax.png",
-   "tvgId": "Minimax.ro@SD"
-  },
-  {
-   "id": "disney",
-   "name": "Disney Channel",
-   "cat": "Copii",
-   "urls": [
-    "http://91.235.165.117:8002/play/a010/index.m3u8"
-   ],
-   "logo": "logos/disneychannel.png",
-   "tvgId": "DisneyChannel.ro@SD"
-  },
-  {
-   "id": "disneyjr",
-   "name": "Disney Junior",
-   "cat": "Copii",
-   "urls": [
-    "http://91.235.165.117:8002/play/a011/index.m3u8"
-   ],
-   "logo": "logos/disneyjunior.png",
-   "tvgId": "DisneyJunior.ro@SD"
-  },
-  {
-   "id": "nick",
-   "name": "Nickelodeon",
-   "cat": "Copii",
-   "urls": [
-    "http://91.235.165.117:8001/play/a05z/index.m3u8"
-   ],
-   "logo": "logos/nickelodeon.png",
-   "tvgId": "Nickelodeon.ro@SD"
-  },
-  {
-   "id": "nickjr",
-   "name": "Nick Jr.",
-   "cat": "Copii",
-   "urls": [
-    "http://91.235.165.117:8001/play/a038/index.m3u8"
-   ],
-   "logo": "logos/nickjr.png",
-   "tvgId": "NickJr.ro@SD"
-  },
-  {
-   "id": "nicktoons",
-   "name": "Nicktoons",
-   "cat": "Copii",
-   "urls": [
-    "http://91.235.165.117:8001/play/a061/index.m3u8"
-   ],
-   "logo": "logos/nicktoons.png",
-   "tvgId": "Nicktoons.ro@SD"
-  },
-  {
-   "id": "cartoon",
-   "name": "Cartoon Network",
-   "cat": "Copii",
-   "urls": [
-    "http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8",
-    "http://92.114.85.87:8007/play/a009"
-   ],
-   "logo": "logos/cartoonnetwork.png",
-   "tvgId": "CartoonNetworkCEE.uk@Romania"
-  },
-  {
-   "id": "cartoonito",
-   "name": "Cartoonito",
-   "cat": "Copii",
-   "urls": [
-    "http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8",
-    "http://92.114.85.87:8007/play/a008"
-   ],
-   "logo": "logos/cartoonito.png",
-   "tvgId": "CartoonitoCEE.uk@Romania"
-  },
-  {
-   "id": "jimjam",
-   "name": "JimJam",
-   "cat": "Copii",
-   "urls": [
-    "http://88.212.7.14/live/jim_jam_hun/index.m3u8",
-    "http://92.114.85.87:8014/play/a00d/index.m3u8"
-   ],
-   "logo": "logos/jimjam.png",
-   "tvgId": "JimJam.ro@SD"
-  },
-  {
-   "id": "tralala",
-   "name": "TraLaLa",
-   "cat": "Copii",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8"
-   ],
-   "logo": "logos/tralala.png",
-   "tvgId": "TraLaLaTV.ro@SD"
-  },
-  {
-   "id": "tralaladsn",
-   "name": "TraLaLa Desene",
-   "cat": "Copii",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8"
-   ],
-   "logo": "logos/tralaladesene.png",
-   "tvgId": "TraLaLaDSN.ro@SD"
-  },
-  {
-   "id": "deparinti",
-   "name": "DeParinti.ro",
-   "cat": "Copii",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8"
-   ],
-   "logo": "logos/deparinti.png",
-   "tvgId": "DeParintiro.ro@SD"
-  },
-  {
-   "id": "kiss",
-   "name": "Kiss TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8"
-   ],
-   "logo": "logos/kisstv.png",
-   "tvgId": "KissTV.ro@SD"
-  },
-  {
-   "id": "magic",
-   "name": "Magic TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8"
-   ],
-   "logo": "logos/magictv.png",
-   "tvgId": "MagicTV.ro@SD"
-  },
-  {
-   "id": "rock",
-   "name": "Rock TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8"
-   ],
-   "logo": "logos/rocktv.png",
-   "tvgId": "RockTV.ro@SD"
-  },
-  {
-   "id": "utv",
-   "name": "UTV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8"
-   ],
-   "logo": "logos/utv.png",
-   "tvgId": "UTV.ro@SD"
-  },
-  {
-   "id": "taraf",
-   "name": "Taraf TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8"
-   ],
-   "logo": "logos/taraftv.png",
-   "tvgId": "TarafTV.ro@SD"
-  },
-  {
-   "id": "favorit",
-   "name": "Favorit TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8",
-    "http://91.235.165.117:8001/play/a096/index.m3u8"
-   ],
-   "logo": "logos/favorittv.png",
-   "tvgId": "FavoritTV.ro@SD"
-  },
-  {
-   "id": "etno",
-   "name": "Etno TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/etno-tv-sd/index.m3u8",
-    "http://91.235.165.117:8001/play/a091/index.m3u8"
-   ],
-   "logo": "logos/etnotv.png",
-   "tvgId": "EtnoTV.ro@SD"
-  },
-  {
-   "id": "musicch",
-   "name": "Music Channel",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "http://91.235.165.117:8001/play/a01u/index.m3u8"
-   ],
-   "logo": "logos/musicchannel.png",
-   "tvgId": "MusicChannel.ro@SD"
-  },
-  {
-   "id": "hitmusic",
-   "name": "H!t Music",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "http://91.235.165.117:8001/play/a01e/index.m3u8"
-   ],
-   "logo": "logos/hit-music.png",
-   "tvgId": "HtMusicChannel.ro@SD"
-  },
-  {
-   "id": "atomic",
-   "name": "Atomic TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://atomic.streamnet.ro/atomictv.m3u8"
-   ],
-   "logo": "logos/atomictv.png",
-   "tvgId": "AtomicTV.ro@SD"
-  },
-  {
-   "id": "tequila",
-   "name": "Tequila Music",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://stream.tequilamusic.net/hls/tequila_tv.m3u8"
-   ],
-   "logo": "logos/tequilamusic.png",
-   "tvgId": "TequilaMusicTV.ro@SD"
-  },
-  {
-   "id": "boom",
-   "name": "Boom TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://tvboom.ro/live-tv/live.m3u8"
-   ],
-   "logo": "logos/boomtv.jpg",
-   "tvgId": "BoomTV.ro@HD"
-  },
-  {
-   "id": "balcan",
-   "name": "Balcan Music TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8"
-   ],
-   "logo": "logos/balcanmusictv.png",
-   "logoBg": "light",
-   "tvgId": "BalcanMusicTV.ro@HD"
-  },
-  {
-   "id": "zutv",
-   "name": "ZU TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_zutv/live2_zutv_2600k.m3u8"
-   ],
-   "logo": "logos/zutv.png",
-   "tvgId": "RadioZU.ro@720p"
-  },
-  {
-   "id": "rapsodia",
-   "name": "Rapsodia TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/rapsoida-tv-sd/index.m3u8"
-   ],
-   "logo": "logos/rapsodiatv.png",
-   "tvgId": "RapsodiaTV.ro@SD"
-  },
-  {
-   "id": "partymix",
-   "name": "Party Mix HD",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8"
-   ],
-   "logo": "logos/partymix.jpg",
-   "tvgId": "PartyMix.ro@HD"
-  },
-  {
-   "id": "nostalgia",
-   "name": "Nostalgia TV",
-   "cat": "Cultură și muzică",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8"
-   ],
-   "logo": "logos/nostalgiatv.png",
-   "tvgId": "NostalgiaTV.ro@HD"
-  },
-  {
-   "id": "antenastars",
-   "name": "Antena Stars HD",
-   "cat": "Divertisment",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8",
-    "https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10.m3u8"
-   ],
-   "logo": "logos/antenastars.png",
-   "tvgId": "AntenaStars.ro@HD"
-  },
-  {
-   "id": "antenamonden",
-   "name": "Antena Monden",
-   "cat": "Divertisment",
-   "urls": [
-    "https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8"
-   ],
-   "logo": "logos/antenamonden.png",
-   "tvgId": "AntenaMonden.ro@SD"
-  },
-  {
-   "id": "happy",
-   "name": "Happy Channel HD",
-   "cat": "Divertisment",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8",
-    "https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12.m3u8"
-   ],
-   "logo": "logos/happychannel.png",
-   "tvgId": "HappyChannel.ro@HD"
-  },
-  {
-   "id": "paprika",
-   "name": "TV Paprika",
-   "cat": "Divertisment",
-   "urls": [
-    "http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8",
-    "http://88.212.7.14/live/parpika_hun/index.m3u8"
-   ],
-   "logo": "logos/tvpaprika.png",
-   "tvgId": "TVPaprika.ro@SD"
-  },
-  {
-   "id": "tlc",
-   "name": "TLC",
-   "cat": "Divertisment",
-   "urls": [
-    "http://91.235.165.117:8001/play/a08f/index.m3u8"
-   ],
-   "logo": "logos/tlc.png",
-   "tvgId": "TLC.ro@SD"
-  },
-  {
-   "id": "hgtv",
-   "name": "HGTV",
-   "cat": "Divertisment",
-   "urls": [
-    "http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8",
-    "http://88.212.7.14/live/hgtv_hun/index.m3u8"
-   ],
-   "logo": "logos/hgtv.png",
-   "tvgId": "HGTV.ro@SD"
-  },
-  {
-   "id": "beautyon",
-   "name": "Beauty ON",
-   "cat": "Divertisment",
-   "urls": [
-    "http://91.235.165.117:8002/play/bautyon_hd/index.m3u8"
-   ],
-   "logo": "logos/beautyon.jpg",
-   "tvgId": "BeautyON.ro@SD"
-  },
-  {
-   "id": "travelmix",
-   "name": "Travel Mix",
-   "cat": "Divertisment",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/travel-mix-hd/index.m3u8",
-    "http://91.235.165.117:8001/play/a08d/index.m3u8"
-   ],
-   "logo": "logos/travelmix.png",
-   "tvgId": "TravelMix.ro@SD"
-  },
-  {
-   "id": "chefi",
-   "name": "Chefi.ro HD",
-   "cat": "Divertisment",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8",
-    "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8"
-   ],
-   "logo": "logos/chefi.png",
-   "tvgId": "Chefiro.ro@SD"
-  },
-  {
-   "id": "accesdirect",
-   "name": "Acces Direct",
-   "cat": "Divertisment",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8"
-   ],
-   "logo": "logos/accesdirect.png",
-   "tvgId": "AccesDirect.ro@SD"
-  },
-  {
-   "id": "inpuimei",
-   "name": "In Puii Mei",
-   "cat": "Divertisment",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8"
-   ],
-   "logo": "logos/inpuiimei.png",
-   "logoBg": "light",
-   "tvgId": "InPuiiMei.ro@SD"
-  },
-  {
-   "id": "iumor",
-   "name": "iUmor",
-   "cat": "Divertisment",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8"
-   ],
-   "logo": "logos/iumor.png",
-   "tvgId": "iUmor.ro@SD"
-  },
-  {
-   "id": "iroast",
-   "name": "iRoast",
-   "cat": "Divertisment",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8"
-   ],
-   "logo": "logos/iroast.png",
-   "logoBg": "light",
-   "tvgId": "iRoast.ro@SD"
-  },
-  {
-   "id": "comedyplay",
-   "name": "Comedy Play",
-   "cat": "Divertisment",
-   "urls": [
-    "https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8"
-   ],
-   "logo": "logos/comedyplay.png",
-   "tvgId": "ComedyPlay.ro@SD"
-  },
-  {
-   "id": "mireasa",
-   "name": "Mireasa",
-   "cat": "Divertisment",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_mireasaunu/live2_mireasaunu_1000k.m3u8"
-   ],
-   "logo": "logos/mireasa.png",
-   "logoBg": "light",
-   "tvgId": "Mireasa.ro@SD"
-  },
-  {
-   "id": "insula",
-   "name": "Insula non stop",
-   "cat": "Divertisment",
-   "urls": [
-    "https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05_3000k.m3u8",
-    "https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8"
-   ],
-   "logo": "logos/insulanonstop.png",
-   "tvgId": "Insulanonstop.ro@SD"
-  },
-  {
-   "id": "trinitas",
-   "name": "Trinitas TV",
-   "cat": "Religioase",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8"
-   ],
-   "logo": "logos/trinitastv.png",
-   "tvgId": "TrinitasTV.ro@SD"
-  },
-  {
-   "id": "alfaomega",
-   "name": "Alfa Omega TV",
-   "cat": "Religioase",
-   "urls": [
-    "https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8"
-   ],
-   "logo": "logos/alfaomegatv.png",
-   "tvgId": "AlfaOmegaTV.ro@SD"
-  },
-  {
-   "id": "angelus",
-   "name": "Angelus TV",
-   "cat": "Religioase",
-   "urls": [
-    "https://video.angelustv.ro/hls/angelustv.m3u8"
-   ],
-   "logo": "logos/angelustv.png",
-   "logoBg": "light",
-   "tvgId": "AngelusTV.ro@SD"
-  },
-  {
-   "id": "speranta",
-   "name": "Speranța TV",
-   "cat": "Religioase",
-   "urls": [
-    "https://jstre.am/live/jsl:2gNjpghXRLE.m3u8"
-   ],
-   "logo": "logos/sperantatv.png",
-   "tvgId": "SperantaTV.ro@SD"
-  },
-  {
-   "id": "a3sv",
-   "name": "Antena 3 Suceava",
-   "cat": "Regionale",
-   "urls": [
-    "https://livestream.a3sv.ro/master.m3u8"
-   ],
-   "logo": "logos/antena3suceava.png",
-   "tvgId": "Antena3Suceava.ro@SD"
-  },
-  {
-   "id": "a3ct",
-   "name": "Antena 3 Constanța",
-   "cat": "Regionale",
-   "urls": [
-    "https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8"
-   ],
-   "logo": "logos/antena3constanta.jpg",
-   "tvgId": "Antena3Constanta.ro@SD"
-  },
-  {
-   "id": "tvarad",
-   "name": "TV Arad",
-   "cat": "Regionale",
-   "urls": [
-    "https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8"
-   ],
-   "logo": "logos/tvarad.png",
-   "tvgId": "TVArad.ro@SD"
-  },
-  {
-   "id": "banat",
-   "name": "Banat TV",
-   "cat": "Regionale",
-   "urls": [
-    "https://www.btv.ro/hls/banat-tv.m3u8"
-   ],
-   "logo": "logos/banattv.png",
-   "tvgId": "BanatTV.ro@SD"
-  },
-  {
-   "id": "bihor",
-   "name": "Bihor TV",
-   "cat": "Regionale",
-   "urls": [
-    "https://bihor-tv.ro/hls/bihortv.m3u8"
-   ],
-   "logo": "logos/bihortv.png",
-   "tvgId": "BihorTV.ro@SD"
-  },
-  {
-   "id": "bucovina",
-   "name": "Bucovina TV",
-   "cat": "Regionale",
-   "urls": [
-    "https://www.bucovinatv.ro/proxy/video/playlist.m3u8"
-   ],
-   "logo": "logos/bucovinatv.png",
-   "tvgId": "BucovinaTV.ro@SD"
-  },
-  {
-   "id": "arges",
-   "name": "Argeș TV",
-   "cat": "Regionale",
-   "urls": [
-    "https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8"
-   ],
-   "logo": "logos/argestv.png",
-   "tvgId": "ArgesTV.ro@SD"
-  },
-  {
-   "id": "columna",
-   "name": "Columna TV",
-   "cat": "Regionale",
-   "urls": [
-    "https://cdn.streamnet.pro/columnatv/live/playlist.m3u8"
-   ],
-   "logo": "logos/columnatv.png",
-   "tvgId": "ColumnaTV.ro@SD"
-  },
-  {
-   "id": "orizont",
-   "name": "Orizont TV",
-   "cat": "Regionale",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8"
-   ],
-   "logo": "logos/orizonttv.png",
-   "tvgId": "OrizontTV.ro@SD"
-  },
-  {
-   "id": "tvas",
-   "name": "TV AS",
-   "cat": "Regionale",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8"
-   ],
-   "logo": "logos/tvas.png",
-   "tvgId": "TVAS.ro@SD"
-  },
-  {
-   "id": "kapital",
-   "name": "Kapital TV",
-   "cat": "Regionale",
-   "urls": [
-    "https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8"
-   ],
-   "logo": "logos/kapitaltv.png",
-   "tvgId": "KapitalTV.ro@SD"
-  },
-  {
-   "id": "emitv",
-   "name": "EMI TV",
-   "cat": "Regionale",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8"
-   ],
-   "logo": "logos/emitv.png",
-   "tvgId": "EMITV.ro@SD"
-  },
-  {
-   "id": "traditional",
-   "name": "Traditional TV",
-   "cat": "Regionale",
-   "urls": [
-    "https://hls01ns.antenaplay.ro/hls/traditional-tv-hd/index.m3u8"
-   ],
-   "logo": "logos/traditionaltv.png",
-   "tvgId": "TraditionalTV.ro@SD"
-  }
- ]
+  "version": 2,
+  "updated": "2026-11-29",
+  "channels": [
+    {
+      "id": "tvr1",
+      "name": "TVR 1",
+      "cat": "Generaliste",
+      "urls": [
+        "https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-1.png",
+      "tvgId": "TVR1.ro@SD"
+    },
+    {
+      "id": "tvr2",
+      "name": "TVR 2",
+      "cat": "Generaliste",
+      "urls": [
+        "https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-2.png",
+      "tvgId": "TVR2.ro@SD"
+    },
+    {
+      "id": "tvr3",
+      "name": "TVR 3",
+      "cat": "Regionale",
+      "urls": [
+        "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-3.png",
+      "tvgId": "TVR3.ro@SD"
+    },
+    {
+      "id": "tvrinfo",
+      "name": "TVR Info",
+      "cat": "Știri",
+      "urls": [
+        "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-info.png",
+      "tvgId": "TVRInfo.ro@SD"
+    },
+    {
+      "id": "tvrcultural",
+      "name": "TVR Cultural",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-cultural.png",
+      "tvgId": "TVRCultural.ro@SD"
+    },
+    {
+      "id": "tvrfolclor",
+      "name": "TVR Folclor",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-folclor.png",
+      "tvgId": "TVRFolclor.ro@SD"
+    },
+    {
+      "id": "tvrsport",
+      "name": "TVR Sport",
+      "cat": "Sport",
+      "urls": [
+        "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8",
+        "https://hls01ns.antenaplay.ro/hls/tvr-sport-hd/index.m3u8"
+      ],
+      "logo": "logos/tvr-sport.png",
+      "tvgId": "TVRSport.ro@SD"
+    },
+    {
+      "id": "tvrinternational",
+      "name": "TVR International",
+      "cat": "Generaliste",
+      "urls": [
+        "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-international.png",
+      "tvgId": "TVRInternational.ro@SD"
+    },
+    {
+      "id": "digi24",
+      "name": "Digi 24",
+      "cat": "Știri",
+      "urls": [
+        "https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8"
+      ],
+      "logo": "logos/digi-24.png",
+      "tvgId": "Digi24.ro@SD"
+    },
+    {
+      "id": "kanald",
+      "name": "Kanal D",
+      "cat": "Generaliste",
+      "urls": [
+        "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+        "https://stream1.kanald.ro/iphone/knd-live.m3u8"
+      ],
+      "logo": "logos/kanal-d.png",
+      "tvgId": "KanalD.ro@SD"
+    },
+    {
+      "id": "kanald2",
+      "name": "Kanal D2",
+      "cat": "Divertisment",
+      "urls": [
+        "https://stream2.kanald.ro/iphone/knd2-live.m3u8"
+      ],
+      "logo": "logos/kanal-d2.png",
+      "tvgId": "KanalD2.ro@SD"
+    },
+    {
+      "id": "realitatea",
+      "name": "Realitatea Plus",
+      "cat": "Știri",
+      "urls": [
+        "https://stream.realitatea.net/realitatea/plus_md/ts:playlist.m3u8"
+      ],
+      "logo": "logos/realitatea-plus.png",
+      "tvgId": "RealitateaPlus.ro@SD"
+    },
+    {
+      "id": "realitatasport",
+      "name": "Realitatea Sportivă",
+      "cat": "Sport",
+      "urls": [
+        "https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8"
+      ],
+      "logo": "logos/realitatea-sportiva.png",
+      "tvgId": "RealitateaSportiva.ro@SD"
+    },
+    {
+      "id": "realitatastar",
+      "name": "Realitatea Star",
+      "cat": "Divertisment",
+      "urls": [
+        "https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8"
+      ],
+      "logo": "logos/realitatea-star.png",
+      "tvgId": "RealitateaStar.ro@SD"
+    },
+    {
+      "id": "aleph",
+      "name": "Aleph News",
+      "cat": "Știri",
+      "urls": [
+        "https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8"
+      ],
+      "logo": "logos/aleph-news.png",
+      "tvgId": "AlephNews.ro@SD"
+    },
+    {
+      "id": "profi24",
+      "name": "Profi 24",
+      "cat": "Știri",
+      "urls": [
+        "https://live.ro24tv.ro/hls/stream.m3u8"
+      ],
+      "logo": "logos/profi24.png",
+      "tvgId": "PROFI24TV.ro@SD"
+    },
+    {
+      "id": "credo",
+      "name": "Credo TV",
+      "cat": "Religioase",
+      "urls": [
+        "https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8",
+        "http://cdn.credonet.tv:1935/ctv/livecredo/playlist.m3u8"
+      ],
+      "logo": "logos/credo-tv.png",
+      "tvgId": "CredoTV.ro@SD"
+    },
+    {
+      "id": "a7tv",
+      "name": "A7 TV",
+      "cat": "Generaliste",
+      "urls": [
+        "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8",
+        "https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8"
+      ],
+      "logo": "logos/a7tv.png",
+      "tvgId": "A7TV.ro@SD"
+    },
+    {
+      "id": "dotto",
+      "name": "Dotto TV",
+      "cat": "Știri",
+      "urls": [
+        "https://live.dottotv.ro/index.m3u8"
+      ],
+      "logo": "logos/dotto-tv.png",
+      "tvgId": "DottoTV.ro@SD"
+    },
+    {
+      "id": "tvrcj",
+      "name": "TVR Cluj",
+      "cat": "Regionale",
+      "urls": [
+        "https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-cluj.png",
+      "tvgId": "TVRCluj.ro@SD"
+    },
+    {
+      "id": "tvrcv",
+      "name": "TVR Craiova",
+      "cat": "Regionale",
+      "urls": [
+        "https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-craiova.png",
+      "tvgId": "TVRCraiova.ro@SD"
+    },
+    {
+      "id": "tvris",
+      "name": "TVR Iași",
+      "cat": "Regionale",
+      "urls": [
+        "https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8",
+        "http://82.208.141.70:8778/1.m3u8"
+      ],
+      "logo": "logos/tvr-iasi.png",
+      "tvgId": "TVRIasi.ro@SD"
+    },
+    {
+      "id": "tvrtgm",
+      "name": "TVR Târgu Mureș",
+      "cat": "Regionale",
+      "urls": [
+        "https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-targu-mures.png",
+      "tvgId": "TVRTarguMures.ro@SD"
+    },
+    {
+      "id": "tvrtm",
+      "name": "TVR Timișoara",
+      "cat": "Regionale",
+      "urls": [
+        "https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8"
+      ],
+      "logo": "logos/tvr-timisoara.png",
+      "tvgId": "TVRTimisoara.ro@SD"
+    },
+    {
+      "id": "antena1",
+      "name": "Antena 1 HD",
+      "cat": "Generaliste",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01.m3u8"
+      ],
+      "logo": "logos/antena1.png",
+      "tvgId": "Antena1.ro@HD"
+    },
+    {
+      "id": "protv",
+      "name": "PRO TV HD",
+      "cat": "Generaliste",
+      "urls": [
+        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0"
+      ],
+      "logo": "logos/protv.png",
+      "logoBg": "light",
+      "tvgId": "PROTV.ro@HD"
+    },
+    {
+      "id": "primatv",
+      "name": "Prima TV",
+      "cat": "Generaliste",
+      "urls": [
+        "****"
+      ],
+      "logo": "logos/primatv.png",
+      "tvgId": "PrimaTV.ro@SD"
+    },
+    {
+      "id": "nationaltv",
+      "name": "National TV",
+      "cat": "Generaliste",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8"
+      ],
+      "logo": "logos/nationaltv.png",
+      "tvgId": "NationalTV.ro@SD"
+    },
+    {
+      "id": "national24",
+      "name": "National 24 Plus",
+      "cat": "Generaliste",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/n24-plus-sd/index.m3u8"
+      ],
+      "logo": "logos/national24plus.png",
+      "tvgId": "National24Plus.ro@SD"
+    },
+    {
+      "id": "acasa",
+      "name": "Acasă HD",
+      "cat": "Generaliste",
+      "urls": [
+        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0"
+      ],
+      "logo": "logos/acasa.png",
+      "tvgId": "Acasa.ro@SD"
+    },
+    {
+      "id": "acasagold",
+      "name": "Acasă Gold HD",
+      "cat": "Generaliste",
+      "urls": [
+        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0"
+      ],
+      "logo": "logos/acasagold.png",
+      "tvgId": "AcasaGold.ro@SD"
+    },
+    {
+      "id": "metropola",
+      "name": "Metropola TV",
+      "cat": "Generaliste",
+      "urls": [
+        "https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8"
+      ],
+      "logo": "logos/metropolatv.png",
+      "tvgId": "MetropolaTV.ro@SD"
+    },
+    {
+      "id": "protvint",
+      "name": "PRO TV International",
+      "cat": "International",
+      "urls": [
+        "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0"
+      ],
+      "logo": "logos/protvinternational.png",
+      "tvgId": "PROTVInternational.ro@SD"
+    },
+    {
+      "id": "antenaint",
+      "name": "Antena International",
+      "cat": "International",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06.m3u8"
+      ],
+      "logo": "logos/antenainternational.png",
+      "tvgId": "AntenaInternational.ro@SD"
+    },
+    {
+      "id": "france24",
+      "name": "France 24 RO",
+      "cat": "International",
+      "urls": [
+        "https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8",
+        "http://170.83.16.50/FRANCE_24/index.m3u8",
+        "http://138.121.15.230:9002/FRANCE-24/index.m3u8"
+      ],
+      "logo": "logos/france24.png"
+    },
+    {
+      "id": "antena3",
+      "name": "Antena 3 CNN HD",
+      "cat": "Știri",
+      "urls": [
+        "https://live3vox.antenaplay.ro/a3free/a3free.m3u8"
+      ],
+      "logo": "logos/antena3cnn.png",
+      "tvgId": "Antena3CNN.ro@SD"
+    },
+    {
+      "id": "romaniatv",
+      "name": "România TV",
+      "cat": "Știri",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8"
+      ],
+      "logo": "logos/tv.png",
+      "tvgId": "RomaniaTV.ro@SD"
+    },
+    {
+      "id": "b1",
+      "name": "B1 TV",
+      "cat": "Știri",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8"
+      ],
+      "logo": "logos/b1tv.png",
+      "tvgId": "B1.ro@SD"
+    },
+    {
+      "id": "alephbiz",
+      "name": "Aleph Business",
+      "cat": "Știri",
+      "urls": [
+        "https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8"
+      ],
+      "logo": "logos/alephbusiness.png",
+      "tvgId": "AlephBusiness.ro@SD"
+    },
+    {
+      "id": "primanews",
+      "name": "Prima News",
+      "cat": "Știri",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8"
+      ],
+      "logo": "logos/primanews.png",
+      "logoBg": "light",
+      "tvgId": "PrimaNews.ro@SD"
+    },
+    {
+      "id": "euronews",
+      "name": "Euronews România",
+      "cat": "Știri",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8"
+      ],
+      "logo": "logos/euronews.png",
+      "tvgId": "EuronewsRomania.ro@SD"
+    },
+    {
+      "id": "ncn",
+      "name": "NCN",
+      "cat": "Știri",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/ncn-sd/index.m3u8"
+      ],
+      "logo": "logos/ncn.png",
+      "tvgId": "NCN.ro@SD"
+    },
+    {
+      "id": "observator",
+      "name": "Observator News",
+      "cat": "Știri",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8"
+      ],
+      "logo": "logos/observatornews.png",
+      "tvgId": "ObservatorNews.ro@SD"
+    },
+    {
+      "id": "digisport1",
+      "name": "Digi Sport 1",
+      "cat": "Sport",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk1%2Fusergendx419snx12kdgwqrnd.m3u8"
+      ],
+      "logo": "logos/digisport1.png",
+      "logoBg": "light",
+      "tvgId": "DigiSport1.ro@SD"
+    },
+    {
+      "id": "digisport2",
+      "name": "Digi Sport 2",
+      "cat": "Sport",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm"
+      ],
+      "logo": "logos/digisport2.png",
+      "logoBg": "light",
+      "tvgId": "DigiSport2.ro@SD"
+    },
+    {
+      "id": "digisport3",
+      "name": "Digi Sport 3",
+      "cat": "Sport",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm"
+      ],
+      "logo": "logos/digisport3.png",
+      "logoBg": "light",
+      "tvgId": "DigiSport3.ro@SD"
+    },
+    {
+      "id": "digisport4",
+      "name": "Digi Sport 4",
+      "cat": "Sport",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm"
+      ],
+      "logo": "logos/digisport4.png",
+      "logoBg": "light",
+      "tvgId": "DigiSport4.ro@SD"
+    },
+    {
+      "id": "pr1",
+      "name": "Prima Sport 1",
+      "cat": "Sport",
+      "urls": [
+        "http://91.235.165.117:8001/play/a07x/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm"
+      ],
+      "logo": "logos/primasport1.png",
+      "tvgId": "PrimaSport1.ro@SD"
+    },
+    {
+      "id": "pr2",
+      "name": "Prima Sport 2",
+      "cat": "Sport",
+      "urls": [
+        "http://91.235.165.117:8001/play/a07y/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk2%2Fusergenrnd0clv03fyt-got.htm"
+      ],
+      "logo": "logos/primasport2.png",
+      "tvgId": "PrimaSport2.ro@SD"
+    },
+    {
+      "id": "pr3",
+      "name": "Prima Sport 3",
+      "cat": "Sport",
+      "urls": [
+        "http://91.235.165.117:8001/play/a07z/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk3%2Fusergenrx4t0l8sybkr-got.htm"
+      ],
+      "logo": "logos/primasport3.png",
+      "tvgId": "PrimaSport3.ro@SD"
+    },
+    {
+      "id": "pr4",
+      "name": "Prima Sport 4",
+      "cat": "Sport",
+      "urls": [
+        "http://91.235.165.117:8001/play/a080/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm"
+      ],
+      "logo": "logos/primasport4.png",
+      "tvgId": "PrimaSport4.ro@SD"
+    },
+    {
+      "id": "pr5",
+      "name": "Prima Sport 5",
+      "cat": "Sport",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm"
+      ],
+      "logo": "logos/primasport5.jpg",
+      "tvgId": "PrimaSport5.ro@HD"
+    },
+    {
+      "id": "antenasport",
+      "name": "AntenaSport",
+      "cat": "Sport",
+      "urls": [
+        "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8"
+      ],
+      "logo": "logos/antenasport.png",
+      "tvgId": "AntenaSport.ro@SD"
+    },
+    {
+      "id": "sportextra",
+      "name": "Sport Extra",
+      "cat": "Sport",
+      "urls": [
+        "http://91.235.165.117:8001/play/a087/index.m3u8"
+      ],
+      "logo": "logos/sportextra.png",
+      "logoBg": "light",
+      "tvgId": "SportExtra.ro@SD"
+    },
+    {
+      "id": "sportfm",
+      "name": "Sport Total FM",
+      "cat": "Sport",
+      "urls": [
+        "https://livesptfm.com/SPTFM/Live/playlist.m3u8"
+      ],
+      "logo": "logos/sporttotalfm.png",
+      "tvgId": "SportTotalFM.ro@SD"
+    },
+    {
+      "id": "proarena",
+      "name": "Pro Arena",
+      "cat": "Sport",
+      "urls": [
+        "****"
+      ],
+      "logo": "logos/proarena.png",
+      "logoBg": "light",
+      "tvgId": "ProArena.ro@SD"
+    },
+    {
+      "id": "hbo",
+      "name": "HBO",
+      "cat": "Filme",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8",
+        "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8"
+      ],
+      "logo": "logos/hbo.png",
+      "tvgId": "HBO.ro@SD"
+    },
+    {
+      "id": "hbo2",
+      "name": "HBO 2",
+      "cat": "Filme",
+      "urls": [
+        "http://185.227.34.179:8080/hbo-2-hd/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8",
+        "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8"
+      ],
+      "logo": "logos/hbo2.png",
+      "tvgId": "HBO2.ro@SD"
+    },
+    {
+      "id": "hbo3",
+      "name": "HBO 3",
+      "cat": "Filme",
+      "urls": [
+        "http://185.227.34.179:8080/hbo-3-hd/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8",
+        "http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8"
+      ],
+      "logo": "logos/hbo3.png",
+      "tvgId": "HBO3.ro@SD"
+    },
+    {
+      "id": "cinemax",
+      "name": "Cinemax",
+      "cat": "Filme",
+      "urls": [
+        "http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8",
+        "http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8"
+      ],
+      "logo": "logos/cinemax.png",
+      "logoBg": "light",
+      "tvgId": "Cinemax.cz@Romania"
+    },
+    {
+      "id": "cinemax2",
+      "name": "Cinemax 2",
+      "cat": "Filme",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8",
+        "http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8"
+      ],
+      "logo": "logos/cinemax2.png",
+      "logoBg": "light",
+      "tvgId": "Cinemax2.cz@Romania"
+    },
+    {
+      "id": "amc",
+      "name": "AMC",
+      "cat": "Filme",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8",
+        "http://88.212.7.14/live/amc_hun/index.m3u8"
+      ],
+      "logo": "logos/amc.png",
+      "tvgId": "AMCEurope.uk@Romania"
+    },
+    {
+      "id": "filmnow",
+      "name": "Film Now",
+      "cat": "Filme",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8"
+      ],
+      "logo": "logos/filmnow.png",
+      "tvgId": "FilmNow.ro@SD"
+    },
+    {
+      "id": "cinemaraton",
+      "name": "Cinemaraton Plus HD",
+      "cat": "Filme",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8"
+      ],
+      "logo": "logos/cinemaratonplus.png",
+      "logoBg": "light",
+      "tvgId": "CinemaratonPlus.ro@HD"
+    },
+    {
+      "id": "viasatkino",
+      "name": "Viasat Kino",
+      "cat": "Filme",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8"
+      ],
+      "logo": "logos/viasatkino.png",
+      "tvgId": "ViasatKino.ro@SD"
+    },
+    {
+      "id": "warner",
+      "name": "Warner TV",
+      "cat": "Filme",
+      "urls": [
+        "http://88.212.15.50/live/warner_tv/index.m3u8"
+      ],
+      "logo": "logos/warnertv.png",
+      "tvgId": "WarnerTV.ro@SD"
+    },
+    {
+      "id": "skyshow1",
+      "name": "SkyShowtime 1",
+      "cat": "Filme",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm"
+      ],
+      "logo": "logos/skyshowtime1.png",
+      "logoBg": "light",
+      "tvgId": "SkyShowtime1.ro@HD"
+    },
+    {
+      "id": "skyshow2",
+      "name": "SkyShowtime 2",
+      "cat": "Filme",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm"
+      ],
+      "logo": "logos/skyshowtime2.png",
+      "logoBg": "light",
+      "tvgId": "SkyShowtime2.ro@HD"
+    },
+    {
+      "id": "cinewow",
+      "name": "CineWow",
+      "cat": "Filme",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8"
+      ],
+      "logo": "logos/cinewow.png",
+      "tvgId": "CineWow.ro@SD"
+    },
+    {
+      "id": "bollywood",
+      "name": "Bollywood",
+      "cat": "Filme",
+      "urls": [
+        "http://176.118.197.101/Bollywood_HD/index.m3u8",
+        "https://hls02ns.antenaplay.ro/hls/bollywood-clasic-sd/index.m3u8"
+      ],
+      "logo": "logos/bollywood.png",
+      "tvgId": "BollywoodClassic.ro@Romania"
+    },
+    {
+      "id": "procinema",
+      "name": "Pro Cinema",
+      "cat": "Filme",
+      "urls": [
+        "****"
+      ],
+      "logo": "logos/procinema.png",
+      "logoBg": "light",
+      "tvgId": "ProCinema.ro@SD"
+    },
+    {
+      "id": "digiworld",
+      "name": "Digi World",
+      "cat": "Documentare",
+      "urls": [
+        "****"
+      ],
+      "logo": "logos/digiworld.png"
+    },
+    {
+      "id": "digilife",
+      "name": "Digi Life",
+      "cat": "Documentare",
+      "urls": [
+        "****"
+      ],
+      "logo": "logos/digilife.png",
+      "logoBg": "light"
+    },
+    {
+      "id": "discovery",
+      "name": "Discovery Channel",
+      "cat": "Documentare",
+      "urls": [
+        "http://102.129.186.182:81/discovery/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8",
+        "http://88.212.7.14/live/discovery_hungary/index.m3u8"
+      ],
+      "logo": "logos/discoverychannel.png",
+      "logoBg": "light",
+      "tvgId": "DiscoveryChannel.ro@SD"
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "cat": "Documentare",
+      "urls": [
+        "http://91.235.165.117:8001/play/a08t/index.m3u8",
+        "http://170.83.16.50/HISTORY/index.m3u8",
+        "http://88.212.7.14/live/history_hun/index.m3u8"
+      ],
+      "logo": "logos/history.png",
+      "tvgId": "History.ro@SD"
+    },
+    {
+      "id": "natgeo",
+      "name": "National Geographic",
+      "cat": "Documentare",
+      "urls": [
+        "http://92.114.85.87:8006/play/a00a/index.m3u8",
+        "http://138.121.15.230:9002/NAT-GEO/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
+      ],
+      "logo": "logos/nationalgeographic.png",
+      "logoBg": "light",
+      "tvgId": "NationalGeographic.ro@SD"
+    },
+    {
+      "id": "natgeowild",
+      "name": "Nat Geo Wild",
+      "cat": "Documentare",
+      "urls": [
+        "http://92.114.85.87:8010/play/a005/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
+        "http://88.212.7.14/live/ngw_hun/index.m3u8"
+      ],
+      "logo": "logos/natgeowild.png",
+      "logoBg": "light"
+    },
+    {
+      "id": "viasatexplore",
+      "name": "Viasat Explore",
+      "cat": "Documentare",
+      "urls": [
+        "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8"
+      ],
+      "logo": "logos/viasatexplore.png",
+      "tvgId": "ViasatExplore.ro@SD"
+    },
+    {
+      "id": "viasathistory",
+      "name": "Viasat History",
+      "cat": "Documentare",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8",
+        "http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8"
+      ],
+      "logo": "logos/viasathistory.png",
+      "tvgId": "ViasatHistory.ro@SD"
+    },
+    {
+      "id": "viasatnature",
+      "name": "Viasat Nature",
+      "cat": "Documentare",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vnature/usergenrnd2g9eqk.m3u8",
+        "http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8"
+      ],
+      "logo": "logos/viasatnature.png",
+      "tvgId": "ViasatNature.ro@SD"
+    },
+    {
+      "id": "exploris",
+      "name": "Exploris",
+      "cat": "Documentare",
+      "urls": [
+        "****"
+      ],
+      "logo": "logos/exploris.png",
+      "tvgId": "Exploris.ro@SD"
+    },
+    {
+      "id": "minimax",
+      "name": "Minimax",
+      "cat": "Copii",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8",
+        "https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8",
+        "http://88.212.7.14/live/minimax_hun/index.m3u8"
+      ],
+      "logo": "logos/minimax.png",
+      "tvgId": "Minimax.ro@SD"
+    },
+    {
+      "id": "disney",
+      "name": "Disney Channel",
+      "cat": "Copii",
+      "urls": [
+        "http://185.227.34.179:8080/disney-channel-hd/index.m3u8",
+        "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
+        "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8"
+      ],
+      "logo": "logos/disneychannel.png",
+      "tvgId": "DisneyChannel.ro@SD"
+    },
+    {
+      "id": "disneyjr",
+      "name": "Disney Junior",
+      "cat": "Copii",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8",
+        "http://88.212.15.50/live/test_disney_junior/playlist.m3u8"
+      ],
+      "logo": "logos/disneyjunior.png",
+      "tvgId": "DisneyJunior.ro@SD"
+    },
+    {
+      "id": "nick",
+      "name": "Nickelodeon",
+      "cat": "Copii",
+      "urls": [
+        "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
+        "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+        "http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8"
+      ],
+      "logo": "logos/nickelodeon.png",
+      "tvgId": "Nickelodeon.ro@SD"
+    },
+    {
+      "id": "nickjr",
+      "name": "Nick Jr.",
+      "cat": "Copii",
+      "urls": [
+        "http://102.129.186.182:81/nick/index.m3u8",
+        "http://92.114.85.87:8013/play/a004/index.m3u8",
+        "https://stream8.cinerama.uz/1501/playlist.m3u8"
+      ],
+      "logo": "logos/nickjr.png",
+      "tvgId": "NickJr.ro@SD"
+    },
+    {
+      "id": "nicktoons",
+      "name": "Nicktoons",
+      "cat": "Copii",
+      "urls": [
+        "http://92.114.85.87:8013/play/a008/index.m3u8",
+        "http://41.205.93.154/NICKTOONS/index.m3u8",
+        "http://88.212.15.50/live/test_nicktoons/playlist.m3u8"
+      ],
+      "logo": "logos/nicktoons.png",
+      "tvgId": "Nicktoons.ro@SD"
+    },
+    {
+      "id": "cartoon",
+      "name": "Cartoon Network",
+      "cat": "Copii",
+      "urls": [
+        "http://176.65.153.40:6002/play/a013/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8",
+        "http://45.132.87.69:8080/cartoon_network/index.m3u8"
+      ],
+      "logo": "logos/cartoonnetwork.png",
+      "tvgId": "CartoonNetworkCEE.uk@Romania"
+    },
+    {
+      "id": "cartoonito",
+      "name": "Cartoonito",
+      "cat": "Copii",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8",
+        "http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8"
+      ],
+      "logo": "logos/cartoonito.png",
+      "tvgId": "CartoonitoCEE.uk@Romania"
+    },
+    {
+      "id": "jimjam",
+      "name": "JimJam",
+      "cat": "Copii",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fsaruman1.tharen001.cfd%2Fjimy%2Fusergenq3n0lz7kr-got.htm",
+        "http://88.212.7.14/live/jim_jam_hun/index.m3u8"
+      ],
+      "logo": "logos/jimjam.png",
+      "tvgId": "JimJam.ro@SD"
+    },
+    {
+      "id": "tralala",
+      "name": "TraLaLa",
+      "cat": "Copii",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8"
+      ],
+      "logo": "logos/tralala.png",
+      "tvgId": "TraLaLaTV.ro@SD"
+    },
+    {
+      "id": "tralaladsn",
+      "name": "TraLaLa Desene",
+      "cat": "Copii",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8"
+      ],
+      "logo": "logos/tralaladesene.png",
+      "tvgId": "TraLaLaDSN.ro@SD"
+    },
+    {
+      "id": "deparinti",
+      "name": "DeParinti.ro",
+      "cat": "Copii",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8"
+      ],
+      "logo": "logos/deparinti.png",
+      "tvgId": "DeParintiro.ro@SD"
+    },
+    {
+      "id": "kiss",
+      "name": "Kiss TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8"
+      ],
+      "logo": "logos/kisstv.png",
+      "tvgId": "KissTV.ro@SD"
+    },
+    {
+      "id": "magic",
+      "name": "Magic TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://bss1.neterra.tv/magictv/magictv.m3u8",
+        "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8"
+      ],
+      "logo": "logos/magictv.png",
+      "tvgId": "MagicTV.ro@SD"
+    },
+    {
+      "id": "rock",
+      "name": "Rock TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8",
+        "https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8"
+      ],
+      "logo": "logos/rocktv.png",
+      "tvgId": "RockTV.ro@SD"
+    },
+    {
+      "id": "utv",
+      "name": "UTV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8",
+        "https://v2.tustreaming.cl/utv/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8"
+      ],
+      "logo": "logos/utv.png",
+      "tvgId": "UTV.ro@SD"
+    },
+    {
+      "id": "taraf",
+      "name": "Taraf TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8"
+      ],
+      "logo": "logos/taraftv.png",
+      "tvgId": "TarafTV.ro@SD"
+    },
+    {
+      "id": "favorit",
+      "name": "Favorit TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8"
+      ],
+      "logo": "logos/favorittv.png",
+      "tvgId": "FavoritTV.ro@SD"
+    },
+    {
+      "id": "etno",
+      "name": "Etno TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/etno-tv-sd/index.m3u8"
+      ],
+      "logo": "logos/etnotv.png",
+      "tvgId": "EtnoTV.ro@SD"
+    },
+    {
+      "id": "musicch",
+      "name": "Music Channel",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "****"
+      ],
+      "logo": "logos/musicchannel.png",
+      "tvgId": "MusicChannel.ro@SD"
+    },
+    {
+      "id": "hitmusic",
+      "name": "H!t Music",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "****"
+      ],
+      "logo": "logos/hit-music.png",
+      "tvgId": "HtMusicChannel.ro@SD"
+    },
+    {
+      "id": "atomic",
+      "name": "Atomic TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://atomic.streamnet.ro/atomictv.m3u8"
+      ],
+      "logo": "logos/atomictv.png",
+      "tvgId": "AtomicTV.ro@SD"
+    },
+    {
+      "id": "tequila",
+      "name": "Tequila Music",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://stream.tequilamusic.net/hls/tequila_tv.m3u8"
+      ],
+      "logo": "logos/tequilamusic.png",
+      "tvgId": "TequilaMusicTV.ro@SD"
+    },
+    {
+      "id": "boom",
+      "name": "Boom TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://tvboom.ro/live-tv/live.m3u8"
+      ],
+      "logo": "logos/boomtv.jpg",
+      "tvgId": "BoomTV.ro@HD"
+    },
+    {
+      "id": "balcan",
+      "name": "Balcan Music TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8"
+      ],
+      "logo": "logos/balcanmusictv.png",
+      "logoBg": "light",
+      "tvgId": "BalcanMusicTV.ro@HD"
+    },
+    {
+      "id": "zutv",
+      "name": "ZU TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_zutv/live2_zutv.m3u8"
+      ],
+      "logo": "logos/zutv.png",
+      "tvgId": "RadioZU.ro@720p"
+    },
+    {
+      "id": "rapsodia",
+      "name": "Rapsodia TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/rapsoida-tv-sd/index.m3u8"
+      ],
+      "logo": "logos/rapsodiatv.png",
+      "tvgId": "RapsodiaTV.ro@SD"
+    },
+    {
+      "id": "partymix",
+      "name": "Party Mix HD",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8"
+      ],
+      "logo": "logos/partymix.jpg",
+      "tvgId": "PartyMix.ro@HD"
+    },
+    {
+      "id": "nostalgia",
+      "name": "Nostalgia TV",
+      "cat": "Cultură și muzică",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8"
+      ],
+      "logo": "logos/nostalgiatv.png",
+      "tvgId": "NostalgiaTV.ro@HD"
+    },
+    {
+      "id": "antenastars",
+      "name": "Antena Stars HD",
+      "cat": "Divertisment",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10.m3u8"
+      ],
+      "logo": "logos/antenastars.png",
+      "tvgId": "AntenaStars.ro@HD"
+    },
+    {
+      "id": "antenamonden",
+      "name": "Antena Monden",
+      "cat": "Divertisment",
+      "urls": [
+        "https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8"
+      ],
+      "logo": "logos/antenamonden.png",
+      "tvgId": "AntenaMonden.ro@SD"
+    },
+    {
+      "id": "happy",
+      "name": "Happy Channel HD",
+      "cat": "Divertisment",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12.m3u8"
+      ],
+      "logo": "logos/happychannel.png",
+      "tvgId": "HappyChannel.ro@HD"
+    },
+    {
+      "id": "paprika",
+      "name": "TV Paprika",
+      "cat": "Divertisment",
+      "urls": [
+        "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/papi/usergendxs3jk0s9nd.m3u8",
+        "http://88.212.7.14/live/parpika_hun/index.m3u8"
+      ],
+      "logo": "logos/tvpaprika.png",
+      "tvgId": "TVPaprika.ro@SD"
+    },
+    {
+      "id": "tlc",
+      "name": "TLC",
+      "cat": "Divertisment",
+      "urls": [
+        "https://s6.hopslan.com/tlcX/index.m3u8",
+        "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8",
+        "http://88.212.7.14/live/tlc_hungary/index.m3u8"
+      ],
+      "logo": "logos/tlc.png",
+      "tvgId": "TLC.ro@SD"
+    },
+    {
+      "id": "hgtv",
+      "name": "HGTV",
+      "cat": "Divertisment",
+      "urls": [
+        "https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8",
+        "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8",
+        "http://88.212.7.14/live/hgtv_hun/index.m3u8"
+      ],
+      "logo": "logos/hgtv.png",
+      "tvgId": "HGTV.ro@SD"
+    },
+    {
+      "id": "beautyon",
+      "name": "Beauty ON",
+      "cat": "Divertisment",
+      "urls": [
+        "http://91.235.165.117:8002/play/bautyon_hd/index.m3u8"
+      ],
+      "logo": "logos/beautyon.jpg",
+      "tvgId": "BeautyON.ro@SD"
+    },
+    {
+      "id": "travelmix",
+      "name": "Travel Mix",
+      "cat": "Divertisment",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/travel-mix-hd/index.m3u8"
+      ],
+      "logo": "logos/travelmix.png",
+      "tvgId": "TravelMix.ro@SD"
+    },
+    {
+      "id": "chefi",
+      "name": "Chefi.ro HD",
+      "cat": "Divertisment",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8"
+      ],
+      "logo": "logos/chefi.png",
+      "tvgId": "Chefiro.ro@SD"
+    },
+    {
+      "id": "accesdirect",
+      "name": "Acces Direct",
+      "cat": "Divertisment",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8"
+      ],
+      "logo": "logos/accesdirect.png",
+      "tvgId": "AccesDirect.ro@SD"
+    },
+    {
+      "id": "inpuimei",
+      "name": "In Puii Mei",
+      "cat": "Divertisment",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8"
+      ],
+      "logo": "logos/inpuiimei.png",
+      "logoBg": "light",
+      "tvgId": "InPuiiMei.ro@SD"
+    },
+    {
+      "id": "iumor",
+      "name": "iUmor",
+      "cat": "Divertisment",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8"
+      ],
+      "logo": "logos/iumor.png",
+      "tvgId": "iUmor.ro@SD"
+    },
+    {
+      "id": "iroast",
+      "name": "iRoast",
+      "cat": "Divertisment",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8"
+      ],
+      "logo": "logos/iroast.png",
+      "logoBg": "light",
+      "tvgId": "iRoast.ro@SD"
+    },
+    {
+      "id": "comedyplay",
+      "name": "Comedy Play",
+      "cat": "Divertisment",
+      "urls": [
+        "https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8"
+      ],
+      "logo": "logos/comedyplay.png",
+      "tvgId": "ComedyPlay.ro@SD"
+    },
+    {
+      "id": "mireasa",
+      "name": "Mireasa",
+      "cat": "Divertisment",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_mireasaunu/live2_mireasaunu.m3u8",
+        "https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8"
+      ],
+      "logo": "logos/mireasa.png",
+      "logoBg": "light",
+      "tvgId": "Mireasa.ro@SD"
+    },
+    {
+      "id": "insula",
+      "name": "Insula non stop",
+      "cat": "Divertisment",
+      "urls": [
+        "https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8"
+      ],
+      "logo": "logos/insulanonstop.png",
+      "tvgId": "Insulanonstop.ro@SD"
+    },
+    {
+      "id": "trinitas",
+      "name": "Trinitas TV",
+      "cat": "Religioase",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8"
+      ],
+      "logo": "logos/trinitastv.png",
+      "tvgId": "TrinitasTV.ro@SD"
+    },
+    {
+      "id": "alfaomega",
+      "name": "Alfa Omega TV",
+      "cat": "Religioase",
+      "urls": [
+        "https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8"
+      ],
+      "logo": "logos/alfaomegatv.png",
+      "tvgId": "AlfaOmegaTV.ro@SD"
+    },
+    {
+      "id": "angelus",
+      "name": "Angelus TV",
+      "cat": "Religioase",
+      "urls": [
+        "https://video.angelustv.ro/hls/angelustv.m3u8"
+      ],
+      "logo": "logos/angelustv.png",
+      "logoBg": "light",
+      "tvgId": "AngelusTV.ro@SD"
+    },
+    {
+      "id": "speranta",
+      "name": "Speranța TV",
+      "cat": "Religioase",
+      "urls": [
+        "https://jstre.am/live/jsl:2gNjpghXRLE.m3u8"
+      ],
+      "logo": "logos/sperantatv.png",
+      "tvgId": "SperantaTV.ro@SD"
+    },
+    {
+      "id": "a3sv",
+      "name": "Antena 3 Suceava",
+      "cat": "Regionale",
+      "urls": [
+        "https://livestream.a3sv.ro/master.m3u8"
+      ],
+      "logo": "logos/antena3suceava.png",
+      "tvgId": "Antena3Suceava.ro@SD"
+    },
+    {
+      "id": "a3ct",
+      "name": "Antena 3 Constanța",
+      "cat": "Regionale",
+      "urls": [
+        "https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8"
+      ],
+      "logo": "logos/antena3constanta.jpg",
+      "tvgId": "Antena3Constanta.ro@SD"
+    },
+    {
+      "id": "tvarad",
+      "name": "TV Arad",
+      "cat": "Regionale",
+      "urls": [
+        "https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8"
+      ],
+      "logo": "logos/tvarad.png",
+      "tvgId": "TVArad.ro@SD"
+    },
+    {
+      "id": "banat",
+      "name": "Banat TV",
+      "cat": "Regionale",
+      "urls": [
+        "https://www.btv.ro/hls/banat-tv.m3u8"
+      ],
+      "logo": "logos/banattv.png",
+      "tvgId": "BanatTV.ro@SD"
+    },
+    {
+      "id": "bihor",
+      "name": "Bihor TV",
+      "cat": "Regionale",
+      "urls": [
+        "https://bihor-tv.ro/hls/bihortv.m3u8"
+      ],
+      "logo": "logos/bihortv.png",
+      "tvgId": "BihorTV.ro@SD"
+    },
+    {
+      "id": "bucovina",
+      "name": "Bucovina TV",
+      "cat": "Regionale",
+      "urls": [
+        "https://www.bucovinatv.ro/proxy/video/playlist.m3u8"
+      ],
+      "logo": "logos/bucovinatv.png",
+      "tvgId": "BucovinaTV.ro@SD"
+    },
+    {
+      "id": "arges",
+      "name": "Argeș TV",
+      "cat": "Regionale",
+      "urls": [
+        "https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8"
+      ],
+      "logo": "logos/argestv.png",
+      "tvgId": "ArgesTV.ro@SD"
+    },
+    {
+      "id": "columna",
+      "name": "Columna TV",
+      "cat": "Regionale",
+      "urls": [
+        "https://cdn.streamnet.pro/columnatv/live/playlist.m3u8"
+      ],
+      "logo": "logos/columnatv.png",
+      "tvgId": "ColumnaTV.ro@SD"
+    },
+    {
+      "id": "orizont",
+      "name": "Orizont TV",
+      "cat": "Regionale",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8"
+      ],
+      "logo": "logos/orizonttv.png",
+      "tvgId": "OrizontTV.ro@SD"
+    },
+    {
+      "id": "tvas",
+      "name": "TV AS",
+      "cat": "Regionale",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8",
+        "https://stream.toobimedia.org/public/assabac.m3u8"
+      ],
+      "logo": "logos/tvas.png",
+      "tvgId": "TVAS.ro@SD"
+    },
+    {
+      "id": "kapital",
+      "name": "Kapital TV",
+      "cat": "Regionale",
+      "urls": [
+        "https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8"
+      ],
+      "logo": "logos/kapitaltv.png",
+      "tvgId": "KapitalTV.ro@SD"
+    },
+    {
+      "id": "emitv",
+      "name": "EMI TV",
+      "cat": "Regionale",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8",
+        "https://astra.emitv.ro/hls/emi/index.m3u8"
+      ],
+      "logo": "logos/emitv.png",
+      "tvgId": "EMITV.ro@SD"
+    },
+    {
+      "id": "traditional",
+      "name": "Traditional TV",
+      "cat": "Regionale",
+      "urls": [
+        "https://hls01ns.antenaplay.ro/hls/traditional-tv-hd/index.m3u8"
+      ],
+      "logo": "logos/traditionaltv.png",
+      "tvgId": "TraditionalTV.ro@SD"
+    }
+  ]
 }

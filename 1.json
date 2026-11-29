@@ -1,1 +1,13 @@
-
+{
+  "version": 1,
+  "updated": "2026-11-29",
+  "hosts": [
+    {"v":"tvpirat.ro","note":"exemplu, pentru echipa it","added":"2026-11-29"}
+  ],
+  "ips": [
+    {"v":"33.215.162.117","note":"exemplu, pentru echipa it","added":"2026-11-29"}
+  ],
+  "urls": [
+    {"v":"https://tvpirat.tv/proxy5.php","note":"exemplu, pentru echipa it","added":"2026-11-29"}
+  ]
+}
